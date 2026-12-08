@@ -1,6 +1,123 @@
 {
   "concepts": [
     {
+      "id": "2026-12-08-reader-life-lessons",
+      "date": "2026-12-08",
+      "title": "別人的人生課：先動手，把簡單的事做好",
+      "subtitle": "Michael Easter 於 2026 年 12 月 7 日在 Two Percent 發表〈Your Life Lessons〉，副題為「37 life lessons from Two Percent Members」。他剛寫完自己的〈40 Lessons at 40〉，再到社群裏請成員寫下他們真正依之生活的人生課。眾人的清單並不整齊：有牙膏比喻，也有如何為家居配色的建議。其中三句特別值得留下。其一，Nick Smoot：一天親身經歷，勝過一個月靠書與播客「研究」；不要只停留在研究。Jamie MacLennan 在同一篇裏寫：單靠計劃只能學到這麼多，總有一刻要走出去，學習才真正加速。其二，Mandy Phillips：「Simple done excellent is better than complicated done poorly.」簡單而做得好，勝過複雜而做得差。其三，John Wegman：「Push it. But don’t get injured.」要推自己一把，但不要受傷；他說受傷帶來的倒退，比二十歲時大十倍。Pam Karkow 另寫：一再聆聽身體，不對勁就退一步。這些是讀者願意傳下去的規則，不是一位名人打磨過的原則。",
+      "domain": "習慣決策",
+      "tags": [
+        "行動",
+        "研究",
+        "簡單",
+        "受傷",
+        "人生課",
+        "練習"
+      ],
+      "cover": {
+        "emoji": "📘",
+        "gradient": [
+          "#f4efe6",
+          "#ebe4dc"
+        ],
+        "hook": "一天的動手，勝過一個月的研究。簡單而做得好，勝過複雜而做得差。",
+        "image": "img/reader-life-lessons.webp"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "title": "別人的人生課：先動手，把簡單的事做好",
+          "body": "準備若變成了活動本身，就不再是準備。有用的界線是：這次研究有沒有落到一次實際練習。"
+        },
+        {
+          "type": "core",
+          "title": "核心",
+          "body": "Easter 把讀者寄來的人生課收成一篇。值得留下的，是三句。第一，動手勝過只研究。Nick Smoot 的原句是：「You learn more from a day of experiencing a thing than you do from a month “researching” the thing via books and podcasts. You should never get caught ONLY researching (because you’ll get nowhere).」大寫的 ONLY 很重要：這不是反對學習，而是反對準備變成活動本身的循環。Jamie MacLennan 寫：「You can only learn so much by planning. At some point, you gotta get out there. Then the learning really accelerates.」第二，簡單而做得好。Mandy Phillips：「Simple done excellent is better than complicated done poorly.」這是昨天關於「更漂亮的系統」的警告，濃縮成一句。第三，推自己一把，但不要受傷。John Wegman：「Push it. But don’t get injured.」並說受傷帶來的倒退，比二十歲時大十倍。Pam Karkow 另寫：「Listen to your body. Again and again and again. Back off when something is not quite right.」另有一位署名 Rog 的讀者寫：「Happiness is the difference between expectation and reality.」這句容易變成口號；十月已經談過期望，這裏不再重建。該放下的，是賭場那一句連勝建議。原文帶粗口，意為不要跟連勝過不去；Easter 自己註明，照做一次讓他帶著進場金額的十倍離開賭場。連勝是運氣加上一個故事，對金錢、訓練或讀書都不是好規則。「付錢坐頭等艙」也可以放下，除非那個座位真的買到工作或恢復；對多數人，它買到的是一種感覺。"
+        },
+        {
+          "type": "example",
+          "title": "例子",
+          "body": "我喜歡的是來源。這些不是名人打磨過的原則，而是讀者選擇傳下去的話。有一部分因此更接近親身驗證過的規則，而不是有人在賣的方法。「停止研究」若被說成「不要準備」，就說過頭了。五月的 CFA 考試本身就是一個準備項目。有用的切法是：研究有沒有落到一次實際練習，還是取代了那次練習。接到你身上：你正處在記分板很慢的季節——CFA Level II、約兩成的儲蓄率、夏天身材。慢的記分板會邀請更多研究：再一個筆記方法，再一套訓練分化，再一個以後賺錢的點子。有些是有用的。讀者的教訓是那條截止線。若多讀的東西不改變今天的那一次練習，它就是收藏。這一週我選的版本是「簡單而做得好」：一個 CFA 題目，做到不看也能講清楚；一次訓練，照寫好的做，不要升級；儲蓄習慣，不要動它。副業仍然可以再等。認知資本在你做完的那些練習裏，不在你比較過的方法裏。受傷那一句也不是健身房的詩。對你想要的身體，昂貴的錯誤不是稍為輕一點的一週，而是接下來好幾週都不能訓練。"
+        },
+        {
+          "type": "action",
+          "title": "今日行動",
+          "body": "寫三行短句：（1）有一件你一直在研究或重新設計、卻沒有動手做的事；（2）這一週那件事「做完」的最簡單版本，一句話；（3）然後在去找更好的方法之前，先做一次那個簡單版本。若是訓練，再加第四行：身體發出哪一個訊號，就表示你該停下來、退一步。"
+        },
+        {
+          "type": "question",
+          "title": "問你",
+          "body": "別人寄來的人生課裏，哪一句會改變你這一週做的事？哪一句聽起來很有智慧，卻不會改變任何一個小時？"
+        }
+      ],
+      "source": {
+        "label": "Michael Easter，〈Your Life Lessons〉，Two Percent（2026-12-07）",
+        "url": "https://www.twopct.com/p/37-life-lessons-from-you"
+      },
+      "related": [
+        "2026-12-07-three-kinds-of-thinkers",
+        "2026-12-01-first-hard-task"
+      ]
+    },
+    {
+      "id": "2026-12-08-roman-first-images",
+      "date": "2026-12-08",
+      "title": "羅曼太空望遠鏡首批影像：更快、更廣地看見天空",
+      "subtitle": "美國太空總署於 2026 年 12 月 7 日發布南茜·格蕾絲·羅曼太空望遠鏡（Nancy Grace Roman Space Telescope）的首批影像，並於當日在三藩市的美國地球物理聯盟年會上公開。羅曼於 2026 年 8 月 30 日發射。首批共七個視角，其中最大的一幅超過 100 億像素。重點是速度與廣度，不只是美。船底座星雲複合體（Carina Nebula Complex）一幅十億像素的局部，九小時內拼成；美國太空總署說，以往的望遠鏡要以相似解像度覆蓋這麼大的範圍，需要超過一個月。銀河系擁擠核心的鑲嵌圖由 28 個羅曼視場拼成，包含 3 億顆恆星。七個之中有一個不同：它是對南船底座 β（Beta Carinae）的日冕儀測試——這顆亮星距地球 113 光年，沒有已知行星。儀器抵消星光，證明遮光硬件在太空中可用。這不是一張行星的照片。昨天的附錄是蓋亞的目錄；羅曼是另一種賭注：更寬、更快地掃過天空，再回來觀看變化。",
+      "domain": "世界事",
+      "tags": [
+        "天文",
+        "羅曼太空望遠鏡",
+        "日冕儀",
+        "銀河系",
+        "系外行星"
+      ],
+      "cover": {
+        "emoji": "🔭",
+        "gradient": [
+          "#f4efe6",
+          "#ebe4dc"
+        ],
+        "hook": "影像可以比人研究它們來得更快。優勢屬於先選好那一塊天空、那個問題的人。",
+        "image": "img/roman-first-images.webp"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "title": "羅曼太空望遠鏡首批影像：更快、更廣地看見天空",
+          "body": "蓋亞告訴我們東西在哪裏。羅曼要做的，是又寬又快地掃過大片天空，再回來觀看它們如何改變。"
+        },
+        {
+          "type": "core",
+          "title": "核心",
+          "body": "美國太空總署 12 月 7 日的新聞稿寫道：羅曼太空望遠鏡的七個新視角，展示了以高解像度快速巡天的能力，並證明了日後用來直接拍攝太陽系外行星的新技術。這些首批影像於星期一在三藩市的美國地球物理聯盟年會上公開。發射日期是 2026 年 8 月 30 日。首批影像中最大的一幅，包含超過 100 億像素。船底座星雲複合體的一幅十億像素影像，由羅曼在九小時內拼成；以往的望遠鏡要以相似解像度覆蓋這麼大的一片，需要超過一個月。它的紅外視覺能穿過阻擋光學望遠鏡的塵埃。銀河系核心的鑲嵌圖由 28 個羅曼視場拼成，包含 3 億顆恆星；新聞稿說，羅曼真正的特長是巡天速度，而這幅圖預告了即將進行的銀心核球時域巡天，將反覆監測數以億計的恆星。七個視角裏，對南船底座 β（Miaplacidus，又稱 Beta Carinae）的那一個，是日冕儀的測試影片，不是行星照片。這顆星距地球 113 光年，沒有已知行星，亮度也有助加快去除星光。團隊用儀器的軟件與主動元件花了許多小時去掉星光，證明日冕儀的部件在太空中按設計運作，為日後例如「宜居世界天文台」構想鋪路。其餘視角還包括大麥哲倫雲核心、Fornax A，以及 Abell 3128 星系團、獵戶座星雲。試運行仍在繼續，全面科學運作預期不遲於 2027 年 1 月 1 日開始；數據處理後會盡快公開。"
+        },
+        {
+          "type": "example",
+          "title": "例子",
+          "body": "昨天的附錄是蓋亞第四批數據：近 20 億顆恆星的位置、距離與運動。羅曼是另一種賭注。蓋亞告訴我們東西在哪裏。羅曼的設計是又寬又快地掃過大片天空，再回來觀看它們改變，並最終協助遮住一顆星，讓旁邊暗淡的行星能被看見。今天這一個日冕儀片段，只證明遮光在太空中做得到，並沒有拍到行星。第二層效應是一個熟悉的問題，換了新的尺度：影像可以比一個人研究它們來得更快。優勢會移向那個在下一堆像素落地之前，先選好那一塊天空、那個問題的人。這與前幾天「知識先到，理解需時」相鄰，但羅曼把速度本身變成了賣點：九小時對超過一個月。快，不等於已經理解。"
+        },
+        {
+          "type": "action",
+          "title": "今日行動",
+          "body": "若你看到「羅曼拍到新行星」這類標題，先回到美國太空總署原文，只記兩行：（1）七個首批視角裏，日冕儀那一個是遮光測試，對象是一顆沒有已知行星的亮星；（2）「九小時對超過一個月」說的是覆蓋面積與解像度的速度，不是已經完成的科學結論。原文在此：https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+        },
+        {
+          "type": "question",
+          "title": "問你",
+          "body": "當影像來得比理解更快，你會先被畫面的規模吸住，還是先問：這一片天空，現在能回答哪一個問題？"
+        }
+      ],
+      "source": {
+        "label": "NASA，〈NASA Releases First Images From Nancy Grace Roman Space Telescope〉（2026-12-07）",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      },
+      "related": [
+        "2026-12-07-gaia-dr4",
+        "2026-12-06-knowledge-before-understanding"
+      ]
+    },
+    {
       "id": "2026-12-07-three-kinds-of-thinkers",
       "date": "2026-12-07",
       "title": "三種思考者：資料庫、畫布、圖書館",
